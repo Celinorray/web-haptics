@@ -94,3 +94,10 @@ jobLauncher.run(cleanupJob, new JobParametersBuilder()
 
 ### Monitor
 `/actuator/batch-jobs` — job status, step progress, item counts.
+
+
+## 🖥 Cross Platform
+Behavior may differ on Linux / macOS / Windows.
+Platform-specific bugs can be reported.
+## 📄 License
+MIT
